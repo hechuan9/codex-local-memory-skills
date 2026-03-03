@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory Consolidate"
+  short_description: "Merge duplicate memory entries and preserve traceability"
+  default_prompt: "Use $memory-consolidate to merge duplicate local memory entries and archive originals."

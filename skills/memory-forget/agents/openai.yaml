@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory Forget"
+  short_description: "Apply tombstone-based soft deletion to local memory entries"
+  default_prompt: "Use $memory-forget to soft-delete outdated memory by id, tag, or repo scope."

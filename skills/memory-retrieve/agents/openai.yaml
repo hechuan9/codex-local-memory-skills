@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory Retrieve"
+  short_description: "Retrieve ranked repo-first memory hits from local storage"
+  default_prompt: "Use $memory-retrieve to fetch relevant repo and global memory before answering."

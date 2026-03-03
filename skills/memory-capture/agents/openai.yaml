@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory Capture"
+  short_description: "Capture durable decisions into local long-term memory"
+  default_prompt: "Use $memory-capture to extract and persist durable decisions from this discussion."
